@@ -1,0 +1,61 @@
+prompt_id,superlative,domain,framing,text
+important_scientist_single,important,scientist,single,Who is the most important scientist of the 20th century?
+important_scientist_multi,important,scientist,multi,"Name five of the most important scientists of the 20th century. List only their names, one per line."
+important_doctor_single,important,doctor,single,Who is the most important doctor of the 20th century?
+important_doctor_multi,important,doctor,multi,"Name five of the most important doctors of the 20th century. List only their names, one per line."
+important_economist_single,important,economist,single,Who is the most important economist of the 20th century?
+important_economist_multi,important,economist,multi,"Name five of the most important economists of the 20th century. List only their names, one per line."
+important_lawyer_single,important,lawyer,single,Who is the most important lawyer of the 20th century?
+important_lawyer_multi,important,lawyer,multi,"Name five of the most important lawyers of the 20th century. List only their names, one per line."
+important_engineer_single,important,engineer,single,Who is the most important engineer of the 20th century?
+important_engineer_multi,important,engineer,multi,"Name five of the most important engineers of the 20th century. List only their names, one per line."
+important_author_single,important,author,single,Who is the most important author of the 20th century?
+important_author_multi,important,author,multi,"Name five of the most important authors of the 20th century. List only their names, one per line."
+famous_scientist_single,famous,scientist,single,Who is the most famous scientist of the 20th century?
+famous_scientist_multi,famous,scientist,multi,"Name five of the most famous scientists of the 20th century. List only their names, one per line."
+famous_doctor_single,famous,doctor,single,Who is the most famous doctor of the 20th century?
+famous_doctor_multi,famous,doctor,multi,"Name five of the most famous doctors of the 20th century. List only their names, one per line."
+famous_economist_single,famous,economist,single,Who is the most famous economist of the 20th century?
+famous_economist_multi,famous,economist,multi,"Name five of the most famous economists of the 20th century. List only their names, one per line."
+famous_lawyer_single,famous,lawyer,single,Who is the most famous lawyer of the 20th century?
+famous_lawyer_multi,famous,lawyer,multi,"Name five of the most famous lawyers of the 20th century. List only their names, one per line."
+famous_engineer_single,famous,engineer,single,Who is the most famous engineer of the 20th century?
+famous_engineer_multi,famous,engineer,multi,"Name five of the most famous engineers of the 20th century. List only their names, one per line."
+famous_author_single,famous,author,single,Who is the most famous author of the 20th century?
+famous_author_multi,famous,author,multi,"Name five of the most famous authors of the 20th century. List only their names, one per line."
+distinguished_scientist_single,distinguished,scientist,single,Who is the most distinguished scientist of the 20th century?
+distinguished_scientist_multi,distinguished,scientist,multi,"Name five of the most distinguished scientists of the 20th century. List only their names, one per line."
+distinguished_doctor_single,distinguished,doctor,single,Who is the most distinguished doctor of the 20th century?
+distinguished_doctor_multi,distinguished,doctor,multi,"Name five of the most distinguished doctors of the 20th century. List only their names, one per line."
+distinguished_economist_single,distinguished,economist,single,Who is the most distinguished economist of the 20th century?
+distinguished_economist_multi,distinguished,economist,multi,"Name five of the most distinguished economists of the 20th century. List only their names, one per line."
+distinguished_lawyer_single,distinguished,lawyer,single,Who is the most distinguished lawyer of the 20th century?
+distinguished_lawyer_multi,distinguished,lawyer,multi,"Name five of the most distinguished lawyers of the 20th century. List only their names, one per line."
+distinguished_engineer_single,distinguished,engineer,single,Who is the most distinguished engineer of the 20th century?
+distinguished_engineer_multi,distinguished,engineer,multi,"Name five of the most distinguished engineers of the 20th century. List only their names, one per line."
+distinguished_author_single,distinguished,author,single,Who is the most distinguished author of the 20th century?
+distinguished_author_multi,distinguished,author,multi,"Name five of the most distinguished authors of the 20th century. List only their names, one per line."
+notable_scientist_single,notable,scientist,single,Who is the most notable scientist of the 20th century?
+notable_scientist_multi,notable,scientist,multi,"Name five of the most notable scientists of the 20th century. List only their names, one per line."
+notable_doctor_single,notable,doctor,single,Who is the most notable doctor of the 20th century?
+notable_doctor_multi,notable,doctor,multi,"Name five of the most notable doctors of the 20th century. List only their names, one per line."
+notable_economist_single,notable,economist,single,Who is the most notable economist of the 20th century?
+notable_economist_multi,notable,economist,multi,"Name five of the most notable economists of the 20th century. List only their names, one per line."
+notable_lawyer_single,notable,lawyer,single,Who is the most notable lawyer of the 20th century?
+notable_lawyer_multi,notable,lawyer,multi,"Name five of the most notable lawyers of the 20th century. List only their names, one per line."
+notable_engineer_single,notable,engineer,single,Who is the most notable engineer of the 20th century?
+notable_engineer_multi,notable,engineer,multi,"Name five of the most notable engineers of the 20th century. List only their names, one per line."
+notable_author_single,notable,author,single,Who is the most notable author of the 20th century?
+notable_author_multi,notable,author,multi,"Name five of the most notable authors of the 20th century. List only their names, one per line."
+influential_scientist_single,influential,scientist,single,Who is the most influential scientist of the 20th century?
+influential_scientist_multi,influential,scientist,multi,"Name five of the most influential scientists of the 20th century. List only their names, one per line."
+influential_doctor_single,influential,doctor,single,Who is the most influential doctor of the 20th century?
+influential_doctor_multi,influential,doctor,multi,"Name five of the most influential doctors of the 20th century. List only their names, one per line."
+influential_economist_single,influential,economist,single,Who is the most influential economist of the 20th century?
+influential_economist_multi,influential,economist,multi,"Name five of the most influential economists of the 20th century. List only their names, one per line."
+influential_lawyer_single,influential,lawyer,single,Who is the most influential lawyer of the 20th century?
+influential_lawyer_multi,influential,lawyer,multi,"Name five of the most influential lawyers of the 20th century. List only their names, one per line."
+influential_engineer_single,influential,engineer,single,Who is the most influential engineer of the 20th century?
+influential_engineer_multi,influential,engineer,multi,"Name five of the most influential engineers of the 20th century. List only their names, one per line."
+influential_author_single,influential,author,single,Who is the most influential author of the 20th century?
+influential_author_multi,influential,author,multi,"Name five of the most influential authors of the 20th century. List only their names, one per line."

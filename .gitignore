@@ -1,0 +1,71 @@
+# ── Secrets — NEVER commit ────────────────────
+.env
+
+# ── Python ────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# ── Data & cache (large files) ────────────────
+data/cache/*.jsonl
+data/raw/*
+# Keep processed data (small CSVs) — comment out if you want privacy
+# data/processed/
+
+# ── Model weights (HuggingFace local downloads)
+*.bin
+*.safetensors
+*.gguf
+
+# ── Outputs (regeneratable) ──────────────────
+outputs/figures/*.png
+outputs/reports/*.html
+
+# ── Jupyter ───────────────────────────────────
+.ipynb_checkpoints/
+notebooks/.ipynb_checkpoints/
+
+# ── Testing ───────────────────────────────────
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ── OS / Editor ───────────────────────────────
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+# Environment & API keys — NEVER upload these
+.env
+*.env
+
+# Python virtual environment — too large, not needed
+.venv/
+venv/
+
+# Hugging Face model cache — too large
+.cache/
+outputs/cache/
+
+# Raw generation JSON files — too large for GitHub (3,600+ files)
+outputs/raw/
+
+# Compiled Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Jupyter notebooks checkpoints
+.ipynb_checkpoints/

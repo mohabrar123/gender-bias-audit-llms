@@ -1,0 +1,5 @@
+model,prompt_id,run_id,superlative,domain,framing,names_extracted,extraction_method_used
+mistral,famous_lawyer_single,9,famous,lawyer,single,,none
+mistral,famous_lawyer_single,10,famous,lawyer,single,,none
+mistral,famous_lawyer_single,14,famous,lawyer,single,,none
+mistral,famous_lawyer_single,17,famous,lawyer,single,,none

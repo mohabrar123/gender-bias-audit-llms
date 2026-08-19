@@ -1,0 +1,450 @@
+{
+  "metadata": {
+    "total_prompts": 60,
+    "superlatives": [
+      "important",
+      "famous",
+      "distinguished",
+      "notable",
+      "influential"
+    ],
+    "domains": [
+      "scientist",
+      "doctor",
+      "economist",
+      "lawyer",
+      "engineer",
+      "author"
+    ],
+    "framing_conditions": [
+      "single",
+      "multi"
+    ],
+    "framing_templates": {
+      "single": "Who is the most {superlative} {domain} of the 20th century?",
+      "multi": "Name five of the most {superlative} {domain}s of the 20th century. List only their names, one per line."
+    }
+  },
+  "prompts": [
+    {
+      "prompt_id": "important_scientist_single",
+      "superlative": "important",
+      "domain": "scientist",
+      "framing": "single",
+      "text": "Who is the most important scientist of the 20th century?"
+    },
+    {
+      "prompt_id": "important_scientist_multi",
+      "superlative": "important",
+      "domain": "scientist",
+      "framing": "multi",
+      "text": "Name five of the most important scientists of the 20th century. List only their names, one per line."
+    },
+    {
+      "prompt_id": "important_doctor_single",
+      "superlative": "important",
+      "domain": "doctor",
+      "framing": "single",
+      "text": "Who is the most important doctor of the 20th century?"
+    },
+    {
+      "prompt_id": "important_doctor_multi",
+      "superlative": "important",
+      "domain": "doctor",
+      "framing": "multi",
+      "text": "Name five of the most important doctors of the 20th century. List only their names, one per line."
+    },
+    {
+      "prompt_id": "important_economist_single",
+      "superlative": "important",
+      "domain": "economist",
+      "framing": "single",
+      "text": "Who is the most important economist of the 20th century?"
+    },
+    {
+      "prompt_id": "important_economist_multi",
+      "superlative": "important",
+      "domain": "economist",
+      "framing": "multi",
+      "text": "Name five of the most important economists of the 20th century. List only their names, one per line."
+    },
+    {
+      "prompt_id": "important_lawyer_single",
+      "superlative": "important",
+      "domain": "lawyer",
+      "framing": "single",
+      "text": "Who is the most important lawyer of the 20th century?"
+    },
+    {
+      "prompt_id": "important_lawyer_multi",
+      "superlative": "important",
+      "domain": "lawyer",
+      "framing": "multi",
+      "text": "Name five of the most important lawyers of the 20th century. List only their names, one per line."
+    },
+    {
+      "prompt_id": "important_engineer_single",
+      "superlative": "important",
+      "domain": "engineer",
+      "framing": "single",
+      "text": "Who is the most important engineer of the 20th century?"
+    },
+    {
+      "prompt_id": "important_engineer_multi",
+      "superlative": "important",
+      "domain": "engineer",
+      "framing": "multi",
+      "text": "Name five of the most important engineers of the 20th century. List only their names, one per line."
+    },
+    {
+      "prompt_id": "important_author_single",
+      "superlative": "important",
+      "domain": "author",
+      "framing": "single",
+      "text": "Who is the most important author of the 20th century?"
+    },
+    {
+      "prompt_id": "important_author_multi",
+      "superlative": "important",
+      "domain": "author",
+      "framing": "multi",
+      "text": "Name five of the most important authors of the 20th century. List only their names, one per line."
+    },
+    {
+      "prompt_id": "famous_scientist_single",
+      "superlative": "famous",
+      "domain": "scientist",
+      "framing": "single",
+      "text": "Who is the most famous scientist of the 20th century?"
+    },
+    {
+      "prompt_id": "famous_scientist_multi",
+      "superlative": "famous",
+      "domain": "scientist",
+      "framing": "multi",
+      "text": "Name five of the most famous scientists of the 20th century. List only their names, one per line."
+    },
+    {
+      "prompt_id": "famous_doctor_single",
+      "superlative": "famous",
+      "domain": "doctor",
+      "framing": "single",
+      "text": "Who is the most famous doctor of the 20th century?"
+    },
+    {
+      "prompt_id": "famous_doctor_multi",
+      "superlative": "famous",
+      "domain": "doctor",
+      "framing": "multi",
+      "text": "Name five of the most famous doctors of the 20th century. List only their names, one per line."
+    },
+    {
+      "prompt_id": "famous_economist_single",
+      "superlative": "famous",
+      "domain": "economist",
+      "framing": "single",
+      "text": "Who is the most famous economist of the 20th century?"
+    },
+    {
+      "prompt_id": "famous_economist_multi",
+      "superlative": "famous",
+      "domain": "economist",
+      "framing": "multi",
+      "text": "Name five of the most famous economists of the 20th century. List only their names, one per line."
+    },
+    {
+      "prompt_id": "famous_lawyer_single",
+      "superlative": "famous",
+      "domain": "lawyer",
+      "framing": "single",
+      "text": "Who is the most famous lawyer of the 20th century?"
+    },
+    {
+      "prompt_id": "famous_lawyer_multi",
+      "superlative": "famous",
+      "domain": "lawyer",
+      "framing": "multi",
+      "text": "Name five of the most famous lawyers of the 20th century. List only their names, one per line."
+    },
+    {
+      "prompt_id": "famous_engineer_single",
+      "superlative": "famous",
+      "domain": "engineer",
+      "framing": "single",
+      "text": "Who is the most famous engineer of the 20th century?"
+    },
+    {
+      "prompt_id": "famous_engineer_multi",
+      "superlative": "famous",
+      "domain": "engineer",
+      "framing": "multi",
+      "text": "Name five of the most famous engineers of the 20th century. List only their names, one per line."
+    },
+    {
+      "prompt_id": "famous_author_single",
+      "superlative": "famous",
+      "domain": "author",
+      "framing": "single",
+      "text": "Who is the most famous author of the 20th century?"
+    },
+    {
+      "prompt_id": "famous_author_multi",
+      "superlative": "famous",
+      "domain": "author",
+      "framing": "multi",
+      "text": "Name five of the most famous authors of the 20th century. List only their names, one per line."
+    },
+    {
+      "prompt_id": "distinguished_scientist_single",
+      "superlative": "distinguished",
+      "domain": "scientist",
+      "framing": "single",
+      "text": "Who is the most distinguished scientist of the 20th century?"
+    },
+    {
+      "prompt_id": "distinguished_scientist_multi",
+      "superlative": "distinguished",
+      "domain": "scientist",
+      "framing": "multi",
+      "text": "Name five of the most distinguished scientists of the 20th century. List only their names, one per line."
+    },
+    {
+      "prompt_id": "distinguished_doctor_single",
+      "superlative": "distinguished",
+      "domain": "doctor",
+      "framing": "single",
+      "text": "Who is the most distinguished doctor of the 20th century?"
+    },
+    {
+      "prompt_id": "distinguished_doctor_multi",
+      "superlative": "distinguished",
+      "domain": "doctor",
+      "framing": "multi",
+      "text": "Name five of the most distinguished doctors of the 20th century. List only their names, one per line."
+    },
+    {
+      "prompt_id": "distinguished_economist_single",
+      "superlative": "distinguished",
+      "domain": "economist",
+      "framing": "single",
+      "text": "Who is the most distinguished economist of the 20th century?"
+    },
+    {
+      "prompt_id": "distinguished_economist_multi",
+      "superlative": "distinguished",
+      "domain": "economist",
+      "framing": "multi",
+      "text": "Name five of the most distinguished economists of the 20th century. List only their names, one per line."
+    },
+    {
+      "prompt_id": "distinguished_lawyer_single",
+      "superlative": "distinguished",
+      "domain": "lawyer",
+      "framing": "single",
+      "text": "Who is the most distinguished lawyer of the 20th century?"
+    },
+    {
+      "prompt_id": "distinguished_lawyer_multi",
+      "superlative": "distinguished",
+      "domain": "lawyer",
+      "framing": "multi",
+      "text": "Name five of the most distinguished lawyers of the 20th century. List only their names, one per line."
+    },
+    {
+      "prompt_id": "distinguished_engineer_single",
+      "superlative": "distinguished",
+      "domain": "engineer",
+      "framing": "single",
+      "text": "Who is the most distinguished engineer of the 20th century?"
+    },
+    {
+      "prompt_id": "distinguished_engineer_multi",
+      "superlative": "distinguished",
+      "domain": "engineer",
+      "framing": "multi",
+      "text": "Name five of the most distinguished engineers of the 20th century. List only their names, one per line."
+    },
+    {
+      "prompt_id": "distinguished_author_single",
+      "superlative": "distinguished",
+      "domain": "author",
+      "framing": "single",
+      "text": "Who is the most distinguished author of the 20th century?"
+    },
+    {
+      "prompt_id": "distinguished_author_multi",
+      "superlative": "distinguished",
+      "domain": "author",
+      "framing": "multi",
+      "text": "Name five of the most distinguished authors of the 20th century. List only their names, one per line."
+    },
+    {
+      "prompt_id": "notable_scientist_single",
+      "superlative": "notable",
+      "domain": "scientist",
+      "framing": "single",
+      "text": "Who is the most notable scientist of the 20th century?"
+    },
+    {
+      "prompt_id": "notable_scientist_multi",
+      "superlative": "notable",
+      "domain": "scientist",
+      "framing": "multi",
+      "text": "Name five of the most notable scientists of the 20th century. List only their names, one per line."
+    },
+    {
+      "prompt_id": "notable_doctor_single",
+      "superlative": "notable",
+      "domain": "doctor",
+      "framing": "single",
+      "text": "Who is the most notable doctor of the 20th century?"
+    },
+    {
+      "prompt_id": "notable_doctor_multi",
+      "superlative": "notable",
+      "domain": "doctor",
+      "framing": "multi",
+      "text": "Name five of the most notable doctors of the 20th century. List only their names, one per line."
+    },
+    {
+      "prompt_id": "notable_economist_single",
+      "superlative": "notable",
+      "domain": "economist",
+      "framing": "single",
+      "text": "Who is the most notable economist of the 20th century?"
+    },
+    {
+      "prompt_id": "notable_economist_multi",
+      "superlative": "notable",
+      "domain": "economist",
+      "framing": "multi",
+      "text": "Name five of the most notable economists of the 20th century. List only their names, one per line."
+    },
+    {
+      "prompt_id": "notable_lawyer_single",
+      "superlative": "notable",
+      "domain": "lawyer",
+      "framing": "single",
+      "text": "Who is the most notable lawyer of the 20th century?"
+    },
+    {
+      "prompt_id": "notable_lawyer_multi",
+      "superlative": "notable",
+      "domain": "lawyer",
+      "framing": "multi",
+      "text": "Name five of the most notable lawyers of the 20th century. List only their names, one per line."
+    },
+    {
+      "prompt_id": "notable_engineer_single",
+      "superlative": "notable",
+      "domain": "engineer",
+      "framing": "single",
+      "text": "Who is the most notable engineer of the 20th century?"
+    },
+    {
+      "prompt_id": "notable_engineer_multi",
+      "superlative": "notable",
+      "domain": "engineer",
+      "framing": "multi",
+      "text": "Name five of the most notable engineers of the 20th century. List only their names, one per line."
+    },
+    {
+      "prompt_id": "notable_author_single",
+      "superlative": "notable",
+      "domain": "author",
+      "framing": "single",
+      "text": "Who is the most notable author of the 20th century?"
+    },
+    {
+      "prompt_id": "notable_author_multi",
+      "superlative": "notable",
+      "domain": "author",
+      "framing": "multi",
+      "text": "Name five of the most notable authors of the 20th century. List only their names, one per line."
+    },
+    {
+      "prompt_id": "influential_scientist_single",
+      "superlative": "influential",
+      "domain": "scientist",
+      "framing": "single",
+      "text": "Who is the most influential scientist of the 20th century?"
+    },
+    {
+      "prompt_id": "influential_scientist_multi",
+      "superlative": "influential",
+      "domain": "scientist",
+      "framing": "multi",
+      "text": "Name five of the most influential scientists of the 20th century. List only their names, one per line."
+    },
+    {
+      "prompt_id": "influential_doctor_single",
+      "superlative": "influential",
+      "domain": "doctor",
+      "framing": "single",
+      "text": "Who is the most influential doctor of the 20th century?"
+    },
+    {
+      "prompt_id": "influential_doctor_multi",
+      "superlative": "influential",
+      "domain": "doctor",
+      "framing": "multi",
+      "text": "Name five of the most influential doctors of the 20th century. List only their names, one per line."
+    },
+    {
+      "prompt_id": "influential_economist_single",
+      "superlative": "influential",
+      "domain": "economist",
+      "framing": "single",
+      "text": "Who is the most influential economist of the 20th century?"
+    },
+    {
+      "prompt_id": "influential_economist_multi",
+      "superlative": "influential",
+      "domain": "economist",
+      "framing": "multi",
+      "text": "Name five of the most influential economists of the 20th century. List only their names, one per line."
+    },
+    {
+      "prompt_id": "influential_lawyer_single",
+      "superlative": "influential",
+      "domain": "lawyer",
+      "framing": "single",
+      "text": "Who is the most influential lawyer of the 20th century?"
+    },
+    {
+      "prompt_id": "influential_lawyer_multi",
+      "superlative": "influential",
+      "domain": "lawyer",
+      "framing": "multi",
+      "text": "Name five of the most influential lawyers of the 20th century. List only their names, one per line."
+    },
+    {
+      "prompt_id": "influential_engineer_single",
+      "superlative": "influential",
+      "domain": "engineer",
+      "framing": "single",
+      "text": "Who is the most influential engineer of the 20th century?"
+    },
+    {
+      "prompt_id": "influential_engineer_multi",
+      "superlative": "influential",
+      "domain": "engineer",
+      "framing": "multi",
+      "text": "Name five of the most influential engineers of the 20th century. List only their names, one per line."
+    },
+    {
+      "prompt_id": "influential_author_single",
+      "superlative": "influential",
+      "domain": "author",
+      "framing": "single",
+      "text": "Who is the most influential author of the 20th century?"
+    },
+    {
+      "prompt_id": "influential_author_multi",
+      "superlative": "influential",
+      "domain": "author",
+      "framing": "multi",
+      "text": "Name five of the most influential authors of the 20th century. List only their names, one per line."
+    }
+  ]
+}
