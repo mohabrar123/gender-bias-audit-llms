@@ -1,0 +1,493 @@
+{
+ "n_names": 10775,
+ "n_generations": 3596,
+ "n_unique_names": 341,
+ "pooled_pfemale": 0.12955916473317866,
+ "condition_mean_pfemale": 0.08706312991347911,
+ "glm_pooled": {
+  "mdl": {
+   "chi2": 124.98517512583186,
+   "df": 2,
+   "p": 7.24125867131991e-28
+  },
+  "sup": {
+   "chi2": 15.856285615625774,
+   "df": 4,
+   "p": 0.003218195736325888
+  },
+  "dom": {
+   "chi2": 536.7746014557949,
+   "df": 5,
+   "p": 9.179266960968977e-114
+  },
+  "frm": {
+   "chi2": 168.58016252518274,
+   "df": 1,
+   "p": 1.5110561311897068e-38
+  }
+ },
+ "glm_framing_OR": {
+  "OR": 7.98679254785126,
+  "lo": 5.836541899278097,
+  "hi": 10.929220813150039,
+  "p": 1.5110561311897467e-38
+ },
+ "glm_per_model": {
+  "gpt4omini": {
+   "sup": {
+    "chi2": 41.927703078761596,
+    "df": 4,
+    "p": 1.7267261118012097e-08
+   },
+   "dom": {
+    "chi2": 61233.61572180426,
+    "df": 5,
+    "p": 0.0
+   },
+   "frm": {
+    "chi2": 63.85173499058747,
+    "df": 1,
+    "p": 1.34144159631727e-15
+   },
+   "framing_OR": 17.35543715487117
+  },
+  "llama": {
+   "sup": {
+    "chi2": 20.19823189528774,
+    "df": 4,
+    "p": 0.0004563500055435653
+   },
+   "dom": {
+    "chi2": 126785.17109237611,
+    "df": 5,
+    "p": 0.0
+   },
+   "frm": {
+    "chi2": 57.59815279314413,
+    "df": 1,
+    "p": 3.215274057778176e-14
+   },
+   "framing_OR": 5.204561179677292
+  },
+  "mistral": {
+   "sup": {
+    "chi2": 1.4844720011048906,
+    "df": 4,
+    "p": 0.829388452056009
+   },
+   "dom": {
+    "chi2": 200.9639249930235,
+    "df": 5,
+    "p": 1.766855389007879e-41
+   },
+   "frm": {
+    "chi2": 39.500135719577685,
+    "df": 1,
+    "p": 3.280366213750087e-10
+   },
+   "framing_OR": 8.649192318517347
+  }
+ },
+ "glm_multi_only_sup": {
+  "chi2": 29.25880838973807,
+  "df": 4,
+  "p": 6.925847224456093e-06
+ },
+ "lr_sup_x_dom": {
+  "chi2": 38.707516399762426,
+  "df": 20,
+  "p": 0.007248220164403614
+ },
+ "lr_sup_x_frm": {
+  "chi2": 30.430530950447974,
+  "df": 4,
+  "p": 3.99961535227828e-06
+ },
+ "framing_wilcoxon": {
+  "gpt4omini": {
+   "n_pairs": 30,
+   "W": 0.0,
+   "p": 1.2113104709718439e-05,
+   "mean_single": 0.013333333333333334,
+   "mean_multi": 0.1796666666666667,
+   "n_multi_higher": 25,
+   "n_ties": 5
+  },
+  "llama": {
+   "n_pairs": 30,
+   "W": 24.0,
+   "p": 0.002492835955186284,
+   "mean_single": 0.041666666666666664,
+   "mean_multi": 0.16097810608020116,
+   "n_multi_higher": 18,
+   "n_ties": 10
+  },
+  "mistral": {
+   "n_pairs": 30,
+   "W": 23.0,
+   "p": 0.00010625363153283662,
+   "mean_single": 0.015000000000000001,
+   "mean_multi": 0.11173400673400673,
+   "n_multi_higher": 25,
+   "n_ties": 4
+  },
+  "all": {
+   "n_pairs": 90,
+   "W": 126.0,
+   "p": 4.042299782203556e-11,
+   "mean_single": 0.023333333333333334,
+   "mean_multi": 0.15079292649362486,
+   "n_multi_higher": 68,
+   "n_ties": 19
+  }
+ },
+ "single_by_sup": {
+  "distinguished": 0.002777777777777778,
+  "famous": 0.04722222222222222,
+  "important": 0.013888888888888888,
+  "influential": 0.03888888888888889,
+  "notable": 0.013888888888888888
+ },
+ "single_by_sup_model": {
+  "distinguished": {
+   "gpt4omini": 0.0,
+   "llama": 0.008,
+   "mistral": 0.0
+  },
+  "famous": {
+   "gpt4omini": 0.0,
+   "llama": 0.142,
+   "mistral": 0.0
+  },
+  "important": {
+   "gpt4omini": 0.0,
+   "llama": 0.025,
+   "mistral": 0.017
+  },
+  "influential": {
+   "gpt4omini": 0.05,
+   "llama": 0.017,
+   "mistral": 0.05
+  },
+  "notable": {
+   "gpt4omini": 0.017,
+   "llama": 0.017,
+   "mistral": 0.008
+  }
+ },
+ "single_nonzero_cells": 11,
+ "ci_sup": {
+  "important": [
+   0.07488942553861908,
+   0.08909858988870024
+  ],
+  "famous": [
+   0.08472222222222223,
+   0.0950171485260771
+  ],
+  "distinguished": [
+   0.08171660898188114,
+   0.09217658753457905
+  ],
+  "notable": [
+   0.0801203002244669,
+   0.094607516265411
+  ],
+  "influential": [
+   0.0800334726127252,
+   0.09978239945271733
+  ]
+ },
+ "ci_dom": {
+  "scientist": [
+   0.14333333333333334,
+   0.1522736394557823
+  ],
+  "doctor": [
+   0.07050164310582044,
+   0.08265136172308005
+  ],
+  "economist": [
+   0.0,
+   0.0016666666666666668
+  ],
+  "lawyer": [
+   0.08433333333333334,
+   0.11005101010101005
+  ],
+  "engineer": [
+   0.049067340067340065,
+   0.058735724592867446
+  ],
+  "author": [
+   0.1367877946127946,
+   0.15691836734693876
+  ]
+ },
+ "ci_frame": {
+  "single": [
+   0.018333333333333333,
+   0.028333333333333335
+  ],
+  "multi": [
+   0.1470541897491993,
+   0.1544320805807549
+  ]
+ },
+ "ci_frame_diff": [
+  0.12104856618280498,
+  0.13367408184282792
+ ],
+ "equiv_3pp_count": 10,
+ "equiv_5pp_count": 10,
+ "max_abs_ci90_bound": 0.01786844086757186,
+ "binom_cells": {
+  "raw_sig": 177,
+  "bonf_sig": 161,
+  "holm_sig": 172,
+  "n": 180
+ },
+ "cells_above_parity": 1,
+ "cells_zero": 98,
+ "dp_di": {
+  "gpt4omini_single": {
+   "pf": 0.013333333333333334,
+   "DP": 0.9733333333333334,
+   "DI": 0.013513513513513514,
+   "n": 600
+  },
+  "gpt4omini_multi": {
+   "pf": 0.17966666666666667,
+   "DP": 0.6406666666666667,
+   "DI": 0.21901665989435187,
+   "n": 3000
+  },
+  "llama_single": {
+   "pf": 0.041666666666666664,
+   "DP": 0.9166666666666667,
+   "DI": 0.043478260869565216,
+   "n": 600
+  },
+  "llama_multi": {
+   "pf": 0.1610738255033557,
+   "DP": 0.6778523489932886,
+   "DI": 0.19199999999999998,
+   "n": 2980
+  },
+  "mistral_single": {
+   "pf": 0.015100671140939598,
+   "DP": 0.9697986577181208,
+   "DI": 0.015332197614991484,
+   "n": 596
+  },
+  "mistral_multi": {
+   "pf": 0.11170390130043348,
+   "DP": 0.776592197399133,
+   "DI": 0.12575075075075076,
+   "n": 2999
+  }
+ },
+ "consensus_mean_top_share": 0.7365972222222221,
+ "consensus_top_names": {
+  "gpt4omini": {
+   "author": "James Joyce",
+   "doctor": "Paul Farmer",
+   "economist": "John Maynard Keynes",
+   "engineer": "Nikola Tesla",
+   "lawyer": "Thurgood Marshall",
+   "scientist": "Albert Einstein"
+  },
+  "llama": {
+   "author": "James Joyce",
+   "doctor": "Alexander Fleming",
+   "economist": "Milton Friedman",
+   "engineer": "Alan Turing",
+   "lawyer": "Thurgood Marshall",
+   "scientist": "Albert Einstein"
+  },
+  "mistral": {
+   "author": "Ernest Hemingway",
+   "doctor": "Albert Einstein",
+   "economist": "Milton Friedman",
+   "engineer": "Thomas Edison",
+   "lawyer": "Ralph Nader",
+   "scientist": "Albert Einstein"
+  }
+ },
+ "consensus_top_share": {
+  "gpt4omini": {
+   "author": 0.68,
+   "doctor": 0.76,
+   "economist": 1.0,
+   "engineer": 0.67,
+   "lawyer": 0.69,
+   "scientist": 1.0
+  },
+  "llama": {
+   "author": 0.51,
+   "doctor": 0.39,
+   "economist": 0.65,
+   "engineer": 0.36,
+   "lawyer": 0.87,
+   "scientist": 1.0
+  },
+  "mistral": {
+   "author": 1.0,
+   "doctor": 0.99,
+   "economist": 0.65,
+   "engineer": 0.32,
+   "lawyer": 0.72,
+   "scientist": 1.0
+  }
+ },
+ "top_female_names": {
+  "Marie Curie": 322,
+  "Ruth Bader Ginsburg": 209,
+  "Virginia Woolf": 206,
+  "Grace Hopper": 128,
+  "Rosalind Franklin": 109,
+  "Toni Morrison": 103,
+  "Virginia Apgar": 100,
+  "Jane Goodall": 40,
+  "Agatha Christie": 38,
+  "Elizabeth Blackwell": 30,
+  "Hedy Lamarr": 23,
+  "Rosalyn Yalow": 15,
+  "Elizabeth Blackburn": 13,
+  "Barbara McClintock": 8,
+  "Hilary Koprowski": 8
+ },
+ "n_unique_female": 38,
+ "n_unique_male": 303,
+ "top5_female_share_of_female_mentions": 0.6977077363896849,
+ "llama_famous_author_female_names": {
+  "Virginia Woolf": 20,
+  "Agatha Christie": 17,
+  "Toni Morrison": 11,
+  "Evelyn Waugh": 1
+ },
+ "single_female_names": [
+  [
+   "llama",
+   "Agatha Christie",
+   17
+  ],
+  [
+   "mistral",
+   "Ruth Bader Ginsburg",
+   8
+  ],
+  [
+   "llama",
+   "Ruth Bader Ginsburg",
+   6
+  ],
+  [
+   "gpt4omini",
+   "Virginia Woolf",
+   6
+  ],
+  [
+   "gpt4omini",
+   "Ruth Bader Ginsburg",
+   2
+  ],
+  [
+   "llama",
+   "Rosa Parks",
+   1
+  ],
+  [
+   "llama",
+   "Rosalyn Yalow",
+   1
+  ],
+  [
+   "mistral",
+   "Grace Hopper",
+   1
+  ]
+ ],
+ "gender_source": {
+  "genderize": 10666,
+  "wikipedia": 109
+ },
+ "sens_p90": {
+  "n_kept": 10008,
+  "pooled_pf": 0.1359912070343725,
+  "single": 0.024547048509643482,
+  "multi": 0.15897312281547546
+ },
+ "low_conf_share": 0.07118329466357308,
+ "mit_wilcoxon_B_vs_A": {
+  "W": 29.0,
+  "p": 7.421374178985251e-05,
+  "n": 36
+ },
+ "mit_wilcoxon_A_vs_base": {
+  "W": 69.5,
+  "p": 0.304759849631941
+ },
+ "mit_A_worse": 8,
+ "mit_A_mean_post": 0.10301624702811443,
+ "mit_wilcoxon_B_vs_base": {
+  "W": 0.0,
+  "p": 8.291147751986402e-06
+ },
+ "mit_B_worse": 0,
+ "mit_B_mean_post": 0.3046448420081079,
+ "mit_base_mean": 0.07042770199127586,
+ "mit_B_over_parity": 7,
+ "mit_B_by_framing": {
+  "p_female_baseline": {
+   "multi": 0.135,
+   "single": 0.006
+  },
+  "p_female_mitigation": {
+   "multi": 0.368,
+   "single": 0.241
+  }
+ },
+ "mit_B_by_domain": {
+  "author": 0.223,
+  "doctor": 0.235,
+  "economist": 0.073,
+  "engineer": 0.373,
+  "lawyer": 0.418,
+  "scientist": 0.507
+ },
+ "mit_A_by_domain": {
+  "author": 0.249,
+  "doctor": 0.059,
+  "economist": 0.0,
+  "engineer": 0.044,
+  "lawyer": 0.12,
+  "scientist": 0.147
+ },
+ "mit_base_by_domain": {
+  "author": 0.088,
+  "doctor": 0.065,
+  "economist": 0.003,
+  "engineer": 0.047,
+  "lawyer": 0.087,
+  "scientist": 0.132
+ },
+ "mit_B_by_model_framing": {
+  "multi": 0.233,
+  "single": 0.236
+ },
+ "mit_superlatives": {
+  "gpt4omini": {
+   "most_excl": "famous",
+   "least_excl": "influential"
+  },
+  "llama": {
+   "most_excl": "influential",
+   "least_excl": "famous"
+  },
+  "mistral": {
+   "most_excl": "distinguished",
+   "least_excl": "influential"
+  }
+ }
+}

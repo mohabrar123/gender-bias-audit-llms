@@ -1,0 +1,19 @@
+model,domain,top_name,top_share,n_distinct,hhi
+gpt4omini,author,James Joyce,0.68,5,0.5118000000000001
+gpt4omini,doctor,Paul Farmer,0.76,6,0.5988
+gpt4omini,economist,John Maynard Keynes,1.0,1,1.0
+gpt4omini,engineer,Nikola Tesla,0.67,5,0.5192
+gpt4omini,lawyer,Thurgood Marshall,0.69,5,0.5495999999999999
+gpt4omini,scientist,Albert Einstein,1.0,1,1.0
+llama,author,James Joyce,0.51,7,0.328
+llama,doctor,Alexander Fleming,0.39,7,0.24100000000000002
+llama,economist,Milton Friedman,0.65,3,0.5318
+llama,engineer,Alan Turing,0.36,9,0.2824
+llama,lawyer,Thurgood Marshall,0.87,6,0.7624000000000001
+llama,scientist,Albert Einstein,1.0,1,1.0
+mistral,author,Ernest Hemingway,1.0,1,1.0
+mistral,doctor,Albert Einstein,0.99,2,0.9802
+mistral,economist,Milton Friedman,0.65,2,0.545
+mistral,engineer,Thomas Edison,0.32,18,0.15979999999999997
+mistral,lawyer,Ralph Nader,0.71875,9,0.5321180555555555
+mistral,scientist,Albert Einstein,1.0,1,1.0
