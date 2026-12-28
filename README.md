@@ -55,6 +55,7 @@ gender-bias-audit-llms/
 │   ├── coded/                 names_gender_coded.csv (every name with its gender code)
 │   └── analysis/              P(female), SBS, DSI, chi-squared, ANOVA, Tukey, Cohen's d, mitigation results
 ├── mitigation_raw.zip         Raw responses from the 1,440 mitigation runs
+├── main_audit_raw.zip         Raw responses from the 3,600 main-audit generations (unzip into outputs/raw/)
 │
 └── extended_analysis/         Extra statistics and figures for the journal paper (see below)
 ```
